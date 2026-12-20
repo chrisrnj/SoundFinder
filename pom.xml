@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   ~ Sound Finder - Tool used to create SoundType enum for PlayMoreSounds.
-  ~ Copyright (C) 2022 Christiano Rangel
+  ~ Copyright (C) 2022-2026 Christiano Rangel
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -26,23 +26,22 @@
     <artifactId>sound-finder</artifactId>
     <name>Sound Finder</name>
     <version>3.1</version>
-    <url>https://github.com/Epicnicity322/SoundFinder/</url>
+    <url>https://github.com/chrisrnj/SoundFinder/</url>
 
     <issueManagement>
         <system>GitHub</system>
-        <url>https://github.com/Epicnicity322/SoundFinder/issues</url>
+        <url>https://github.com/chrisrnj/SoundFinder/issues</url>
     </issueManagement>
 
     <licenses>
         <license>
             <name>GPL-v3.0</name>
-            <url>http://www.gnu.org/licenses/gpl-3.0.txt</url>
+            <url>https://www.gnu.org/licenses/gpl-3.0.txt</url>
         </license>
     </licenses>
 
     <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -58,7 +57,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
-                <version>3.2.2</version>
+                <version>3.5.1</version>
                 <configuration>
                     <archive>
                         <manifest>
@@ -71,7 +70,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
-                <version>3.3.0</version>
+                <version>3.6.2</version>
                 <configuration>
                     <createDependencyReducedPom>false</createDependencyReducedPom>
                 </configuration>
@@ -96,9 +95,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.github.Epicnicity322</groupId>
-            <artifactId>EpicPluginLib</artifactId>
-            <version>5009c4ce14</version>
+            <groupId>com.github.chrisrnj.EpicPluginLib</groupId>
+            <artifactId>epicpluginlib-core</artifactId>
+            <version>cfd1ba890e</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
@@ -111,7 +110,7 @@
         <dependency>
             <groupId>org.jetbrains</groupId>
             <artifactId>annotations</artifactId>
-            <version>23.0.0</version>
+            <version>26.1.0</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

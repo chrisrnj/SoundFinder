@@ -1,6 +1,6 @@
 /*
  * Sound Finder - Tool used to create SoundType enum for PlayMoreSounds.
- * Copyright (C) 2022  Christiano Rangel
+ * Copyright (C) 2022-2026  Christiano Rangel
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -32,7 +32,7 @@ import java.util.Scanner;
 public final class SoundFinder {
     static final @NotNull Path SOUNDS_FOLDER;
     static final @NotNull String SOUNDS_FOLDER_NAME;
-    private static final @NotNull Version MAX_SOUNDS_VERSION = new Version("1.21.11");
+    private static final @NotNull Version MAX_SOUNDS_VERSION = new Version("26.4.1");
     private static final @NotNull Version MIN_SOUNDS_VERSION = new Version("1.7");
     private static final @NotNull String[] soundResources = new String[]{"sounds 1.7.json", "sounds 1.7.10.json",
             "sounds 1.8.json", "sounds 1.8.9.json", "sounds 1.9.json", "sounds 1.9.4.json", "sounds 1.10.json",
@@ -44,7 +44,8 @@ public final class SoundFinder {
             "sounds 1.20.4.json", "sounds 1.20.5.json", "sounds 1.20.6.json", "sounds 1.21.json", "sounds 1.21.1.json",
             "sounds 1.21.2.json", "sounds 1.21.3.json", "sounds 1.21.4.json", "sounds 1.21.5.json",
             "sounds 1.21.6.json", "sounds 1.21.8.json", "sounds 1.21.9.json", "sounds 1.21.10.json",
-            "sounds 1.21.11.json"};
+            "sounds 1.21.11.json", "sounds 26.1.json", "sounds 26.1.2.json", "sounds 26.2.json", "sounds 26.3.json",
+            "sounds 26.4.json", "sounds 26.4.1.json"};
     private static boolean firstPrompt = true;
 
     static {
